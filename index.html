@@ -242,7 +242,6 @@ footer :is(a,button) { min-height: 44px; display: inline-flex; align-items: cent
 
 #share-address{width:100%;margin:12px 0 4px;padding:10px;border:1px solid var(--rule);border-radius:8px;font:inherit;color:var(--ink)}
 
-.answer-contact{max-width:64rem;margin:0 auto;padding:12px 22px 24px;text-align:center;font-size:.85rem;line-height:1.65;color:var(--muted)}.answer-contact a{color:inherit;text-underline-offset:3px;white-space:nowrap}
 </style></head><body>
 <a class="skip" href="#main">跳到正文</a>
 <header class="nav"><div class="wrap"><button data-act="home">首页</button><nav aria-label="辅助导航"><button data-act="about">测评说明</button></nav></div></header>
@@ -394,7 +393,7 @@ function home(){
  const active=record.started,label=record.done?"查看结果":active?"继续作答":"开始测评";
  return `<section class="home"><div class="home-copy"><h1>优势测评</h1><p>在 180 组描述中，选出更像自己的那一项。</p>
  <div class="actions">${bigButton("start",label)}${linkButton("sample","预览报告")}</div></div><div class="sculpture" aria-hidden="true"></div>
- ${active?`<div class="resume-note">已完成 ${completed()} / 180 题　${linkButton("reset","换人作答")}</div>`:""}</section><p class="answer-contact">对答卷有疑问，请联系 <a href="mailto:teallor@163.com">teallor@163.com</a>。</p>`;
+ ${active?`<div class="resume-note">已完成 ${completed()} / 180 题　${linkButton("reset","换人作答")}</div>`:""}</section>`;
 }
 function about(){
  const source="https://www.cnblogs.com/CGavin/archive/2012/11/16/2772929.html";
