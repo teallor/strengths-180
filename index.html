@@ -306,6 +306,222 @@ footer :is(a,button) { min-height: 44px; display: inline-flex; align-items: cent
  .sg-guide .sg-domain li{margin:0;padding:1pt 2pt}
  .sg-guide .sg-emphasis,.sg-guide .sg-domain{print-color-adjust:exact;-webkit-print-color-adjust:exact}
 }
+
+/* The cover shows the distribution of this response's leading themes. */
+.report .sr-cover,.sr-admin-cover{--cover-paper:#f8fcf9;--cover-quiet:#c5d7cf;--cover-rule:#58756a;color:var(--cover-paper);background:linear-gradient(115deg,#122b2b,#193831 74%,#204237);border:1px solid #244039;border-radius:22px}
+.report .sr-cover{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;gap:clamp(24px,5vw,68px);padding:clamp(28px,4.4vw,55px);margin:0 0 clamp(32px,5vw,60px)}
+.sr-cover .sr-cover-intro{min-width:0}
+.sr-cover .sr-kicker{display:flex;align-items:center;gap:9px;margin:0 0 11px;color:var(--cover-quiet);font-size:.84rem;font-weight:520;letter-spacing:.035em}
+.sr-kicker span{font-size:.8rem}
+.report .sr-cover h1{font-family:var(--sans);font-size:clamp(2.3rem,4.4vw,3.8rem);line-height:1.13;letter-spacing:-.055em;font-weight:620;color:var(--cover-paper);margin:0}
+.sr-cover .sr-description{color:#dfebe4;margin:12px 0 0;line-height:1.55;font-size:.98rem}
+.report .sr-cover .report-actions{display:flex;gap:18px;align-items:center;margin:19px 0 0}
+.sr-cover .report-actions .primary{border:0;border-radius:99px;background:#f3f8f4;color:#173d32;min-height:41px;padding:8px 18px;font-size:.9rem;font-weight:620}
+.sr-cover .report-actions .link{padding:4px 0;color:#e0eee5;min-height:41px;font-size:.9rem;text-decoration:underline;text-decoration-color:#829c90;text-underline-offset:4px}
+.sr-cover :is(button,a):focus-visible{outline-color:#d5efb4}
+.sr-overview{min-width:0;padding:0 0 0 clamp(18px,2.7vw,35px);border-left:1px solid var(--cover-rule);font-variant-numeric:tabular-nums}
+.report .sr-cover .sr-caption,.sr-admin-cover .sr-caption{font-size:.99rem;font-weight:560;letter-spacing:0;margin:0;color:var(--cover-paper);line-height:1.5}
+.sr-execution{--signal:#c7ace8}.sr-influence{--signal:#f3b379}.sr-relationships{--signal:#90c5ee}.sr-thinking{--signal:#92d6b0}
+.sr-overview .sr-bar{display:flex;gap:3px;height:27px;margin:14px 0 12px;overflow:hidden;border-radius:4px}
+.sr-overview .sr-bar i{flex:1;min-width:0;background:var(--signal);border-radius:1px;display:block}
+.sr-overview .sr-counts{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0;padding:0}
+.sr-counts li{display:grid;gap:2px;margin:0;padding:0}
+.sr-counts strong{font-size:1.6rem;line-height:1.2;font-weight:540;color:var(--cover-paper)}
+.sr-counts span{display:flex;align-items:center;gap:4px;white-space:nowrap;color:var(--cover-quiet);font-size:.78rem}
+.sr-counts span::before{content:"";width:5px;height:5px;flex:none;border-radius:50%;background:var(--signal)}
+.sr-overview .sr-ties,.sr-flat p{color:var(--cover-quiet);font-size:.85rem;margin:11px 0 0}
+.sr-flat strong{display:block;font-size:clamp(1.6rem,3.5vw,2.8rem);line-height:1.25;letter-spacing:-.035em;margin-top:7px;color:var(--cover-paper)}
+.sr-admin-cover{padding:18px 21px;margin:10px 0 18px}.sr-admin-cover .sr-overview{border:0;padding:0}
+@media screen{
+ .report:has(.sr-cover){padding-top:clamp(22px,4vw,48px)}
+ .sg-guide .sg-section:first-child{margin-top:0}
+ .sg-guide .sg-rail{gap:8px}
+ .sg-guide .sg-rail button{border:0;border-radius:6px;border-top:3px solid var(--sg-tone);background:var(--sg-tint);padding:11px 10px 12px;min-height:63px}
+ .sg-guide .sg-rail button:hover,.sg-guide .sg-rail button:focus-visible{box-shadow:inset 0 0 0 1px var(--sg-tone)}
+ .sg-guide .sg-rail small{color:var(--sg-tone)}
+ .sg-guide .sg-rail b{font-size:1.2rem;letter-spacing:-.04em;display:block;margin-top:3px}
+ .sg-guide .sg-focus summary{min-height:62px}
+ .sg-guide .sg-focus[open]>.sg-reading{padding-top:4px}
+ .sg-guide .sg-focus .sg-tag{font-size:1.22rem;letter-spacing:-.03em}
+ .sg-guide .sg-reading .sg-action{background:var(--sg-tint);border-radius:7px;padding:10px 13px}
+ .sg-guide .sg-reading .sg-action strong{color:var(--sg-tone)}
+ .sg-guide .sg-reading .sg-evidence{border-top:1px solid #e2e5e6;padding-top:10px}
+ .sg-guide .sg-reading .sg-evidence p{color:#525862;font-size:.9rem}
+ .sg-guide .sg-domain{border-radius:0 0 8px 8px;background:#f7f8f8;padding:12px 10px 9px}
+ .sg-guide .sg-domain .sg-emphasis{background:var(--sg-tint)}
+}
+@media screen and (max-width:720px){
+ .report .sr-cover{display:block;padding:23px 21px 20px;border-radius:16px}
+ .report .sr-cover h1{font-size:clamp(2.1rem,8.3vw,3.15rem)}
+ .sr-cover .sr-kicker{margin-bottom:8px}
+ .sr-cover .sr-description{margin-top:8px;font-size:.92rem}
+ .report .sr-cover .report-actions{margin-top:10px}
+ .sr-cover .sr-overview{margin-top:17px;padding:14px 0 0;border-left:0;border-top:1px solid var(--cover-rule)}
+ .sr-cover .sr-overview .sr-bar{height:17px;margin:8px 0}
+ .sr-counts strong{font-size:1.3rem}
+ .sg-guide .sg-rail{gap:5px}
+ .sg-guide .sg-rail button{padding:7px 5px 8px;min-height:55px}
+ .sg-guide .sg-rail b{font-size:1.02rem}
+}
+@media screen and (max-width:360px){
+ .report .sr-cover{padding:19px 15px 17px}
+ .sr-counts span{font-size:.73rem;gap:3px}
+}
+
+/* A4 results report. Append after all screen and shared report styles. */
+@page talent-report {
+  size: A4 portrait;
+  margin: 15mm 17mm 17mm;
+  @bottom-left {
+    content: "优势测评";
+    color: #555;
+    font: 8.25pt/1.2 "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  @bottom-right {
+    content: "第 " counter(page) " 页";
+    color: #555;
+    font: 8.25pt/1.2 "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+}
+
+@media print {
+  body:has(.report) { page: talent-report }
+  body:has(.report), body:has(.report) main {
+    display:block; height:auto; min-height:0; overflow:visible; background:#fff;
+  }
+  body:has(.report) :is(.nav,footer,#status,.skip),
+  .report :is(.noprint,.report-actions,.sg-rail,.sg-pickers,.sg-chevron,.evidence,.calc) { display:none !important }
+  .report.wrap {
+    width:auto; max-width:none; margin:0; padding:0; text-align:left; color:#171a1c;
+    font:400 10.25pt/1.57 var(--sans,sans-serif);
+  }
+  .report, .report * { box-shadow:none !important; text-shadow:none !important }
+  .report :where(p,li) { orphans:2; widows:2 }
+  .report :is(h1,h2,h3,h4,summary), .report :is(.sg-intro,.sg-tag) {
+    page-break-after:avoid; break-after:avoid-page;
+  }
+
+  .report .sr-cover {
+    --cover-paper:#172321; --cover-quiet:#444d4b; --cover-rule:#939b97;
+    display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); gap:7mm; align-items:center;
+    margin:0 0 5.5mm; padding:0 0 4.3mm;
+    border:0; border-bottom:1.15pt solid #25322e; border-radius:0;
+    background:none; color:var(--cover-paper); break-inside:avoid-page;
+  }
+  .report .sr-cover .sr-kicker { margin:0 0 1.3mm; gap:2mm; font-size:8.6pt; font-weight:550; color:var(--cover-quiet) }
+  .report .sr-cover h1 {
+    margin:0; font:680 26pt/1.23 var(--sans,sans-serif);
+    letter-spacing:-.025em; color:var(--cover-paper);
+  }
+  .report .sr-cover .sr-description {
+    margin:1.5mm 0 0; max-width:30em; font-size:9.7pt; line-height:1.5; color:var(--cover-quiet);
+  }
+  .report .sr-cover .sr-overview { border:0; border-left:.6pt solid var(--cover-rule); padding:0 0 0 5mm; min-width:0 }
+  .report .sr-cover .sr-caption { margin:0; padding:0; font:620 10.2pt/1.4 var(--sans,sans-serif); color:var(--cover-paper) }
+  .report .sr-cover .sr-bar { display:flex; gap:.45mm; height:2.8mm; margin:1.7mm 0 2mm; border-radius:0 }
+  .report .sr-cover .sr-bar i { border-radius:0; print-color-adjust:exact; -webkit-print-color-adjust:exact }
+  .report .sr-cover .sr-counts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1mm }
+  .report .sr-cover .sr-counts li { display:block; padding:0 }
+  .report .sr-cover .sr-counts strong { display:block; font-size:13.8pt; font-weight:620; color:var(--cover-paper) }
+  .report .sr-cover .sr-counts span { display:block; margin:.5mm 0 0; font-size:8.2pt; color:var(--cover-quiet) }
+  .report .sr-cover .sr-counts span::before { display:none }
+  .report .sr-cover :is(.sr-ties,.sr-flat p) { margin:1.3mm 0 0; font-size:8.7pt; color:var(--cover-quiet) }
+  .report .sr-cover .sr-flat strong { margin:1.3mm 0 0; font-size:16pt; color:var(--cover-paper) }
+
+  .report :is(h2,.sg-guide h2) {
+    margin:0 0 1.7mm; color:#192020; font:650 15.8pt/1.3 var(--sans,sans-serif); letter-spacing:-.018em;
+  }
+  .report .sg-guide { font:inherit; color:inherit }
+  .report .sg-guide .sg-section, .report > h2 {
+    margin-top:6.5mm; padding-top:2.4mm; border-top:.65pt solid #949b99;
+  }
+  .report .sg-guide > .sg-section:first-child { margin-top:0; padding-top:0; border-top:0 }
+  .report .sg-guide .sg-intro, .report .report-foot {
+    max-width:54em; margin:1mm 0 2.5mm; color:#454c4a; font-size:9.4pt; line-height:1.55;
+  }
+  .report > h2 + .report-foot { break-after:avoid-page }
+  .report .ranklist + .report-foot { margin:2.5mm 0 0 }
+
+  /* A long tie or a long profile can span pages; keep each short reading unit intact. */
+  .report :is(.sg-guide,.sg-section,.sg-focuses,.sg-reading,.ranklist),
+  .report .sg-guide .sg-focus {
+    display:block; overflow:visible; page-break-inside:auto; break-inside:auto;
+  }
+  .report .sg-guide .sg-focuses { border-top:.6pt solid #aeb6b2 }
+  .report .sg-guide .sg-focus { margin:0; border:0; border-radius:0; border-bottom:.5pt solid #b7bdb9 }
+  .report .sg-focus[open]::details-content { display:block; content-visibility:visible; overflow:visible }
+  .report .sg-guide .sg-focus > summary {
+    display:grid; grid-template-columns:12mm minmax(0,1fr) auto; align-items:baseline; gap:2mm;
+    min-height:0; margin:0; padding:3mm 0 .7mm; color:#192020; background:none;
+  }
+  .report .sg-guide .sg-name { font-size:15pt; font-weight:650; line-height:1.3 }
+  .report .sg-guide .sg-rank { font-size:9.2pt; font-weight:570; color:#434c48; font-variant-numeric:tabular-nums }
+  .report .sg-guide .sg-reading { max-width:none; padding:0 0 2.7mm }
+  .report .sg-guide .sg-tag { margin:0 0 1.7mm 14mm; color:#353d38; font-size:10.4pt; line-height:1.5; font-weight:570 }
+  .report .sg-guide .sg-line {
+    display:grid; grid-template-columns:31mm minmax(0,1fr); align-items:baseline; gap:3mm;
+    margin:1.05mm 0; page-break-inside:avoid; break-inside:avoid-page;
+  }
+  .report .sg-guide .sg-line strong { color:#38413d; font-size:9.35pt; line-height:1.55; font-weight:620 }
+  .report .sg-guide .sg-line p { margin:0; color:#1b211e; font-size:10.15pt; line-height:1.56 }
+
+  .report .sg-guide .sg-pair:has(.sg-pair-prompt) { display:none }
+  .report .sg-guide .sg-pair-result { display:block; margin:0; padding:0; background:none; border:0; }
+  .report .sg-guide .sg-steps { margin:0 0 1.6mm; padding:0 0 1.6mm; border-bottom:.5pt solid #b1b8b4 }
+  .report .sg-guide .sg-steps li, .report .sg-guide .sg-next li {
+    display:grid; align-items:baseline; gap:3mm; padding:1.2mm 0; font-size:10pt; line-height:1.53;
+    page-break-inside:avoid; break-inside:avoid-page;
+  }
+  .report .sg-guide .sg-steps li { grid-template-columns:31mm minmax(0,1fr) }
+  .report .sg-guide .sg-next li { grid-template-columns:10mm 16mm minmax(0,1fr) }
+
+  /* Four self-contained, individually pageable domain rows; text identifies each category in grayscale. */
+  .report .sg-guide .sg-domains { display:block; page-break-inside:auto; break-inside:auto }
+  .report .sg-guide .sg-domain {
+    display:grid; grid-template:"label members" auto "about members" auto / 39mm minmax(0,1fr);
+    align-items:start; column-gap:4mm; margin:0; padding:1.9mm 0;
+    border:0; border-top:.55pt solid #a8afaa; background:none;
+    page-break-inside:avoid; break-inside:avoid-page;
+  }
+  .report .sg-guide .sg-domain h3 { grid-area:label; margin:0; font:650 11.1pt/1.45 var(--sans,sans-serif); color:#18221b }
+  .report .sg-guide .sg-domain > p { grid-area:about; margin:.3mm 0 0; color:#434c46; font:400 8.8pt/1.5 var(--sans,sans-serif) }
+  .report .sg-guide .sg-domain > ol { grid-area:members; display:flex; flex-wrap:wrap; gap:.5mm 2mm; margin:0; padding:0 }
+  .report .sg-guide .sg-domain li {
+    display:inline-flex; align-items:baseline; gap:1.05mm; min-width:20mm; margin:0; padding:0;
+    white-space:nowrap; background:none; color:#343a37; font:400 9.35pt/1.55 var(--sans,sans-serif);
+  }
+  .report .sg-guide .sg-domain li > span { min-width:4.5mm; font-size:8.6pt; font-variant-numeric:tabular-nums; color:inherit }
+  .report .sg-guide .sg-domain .sg-emphasis { font-weight:720; color:#111 }
+  .report .sg-guide .sg-badge { font-size:9pt; color:#303934 }
+  .report .sg-guide .sg-badge::before, .report .sg-guide .sg-domain h3::before {
+    display:inline-block; height:auto; width:auto; margin-right:1.3mm; border:0; background:none;
+    color:#303934; vertical-align:.07em; font:8.5pt/1 Arial,sans-serif;
+  }
+  .report .sg-badge.sg-execution::before, .report .sg-domain.sg-execution h3::before { content:"■" }
+  .report .sg-badge.sg-influence::before, .report .sg-domain.sg-influence h3::before { content:"◆" }
+  .report .sg-badge.sg-relationships::before, .report .sg-domain.sg-relationships h3::before { content:"●" }
+  .report .sg-badge.sg-thinking::before, .report .sg-domain.sg-thinking h3::before { content:"▲" }
+
+  .report .ranklist { margin-top:0; border-top:.7pt solid #767f79 }
+  .report .ranklist > details { border:0; border-bottom:.5pt solid #b7bdb9; page-break-inside:avoid; break-inside:avoid-page }
+  .report .ranklist > details > summary {
+    display:grid; grid-template-columns:16mm minmax(0,1fr) 24mm 17mm; align-items:baseline;
+    gap:2mm; min-height:0; padding:1.8mm 0 1.25mm;
+  }
+  .report .ranklist > details > summary::after { display:none }
+  .report .ranklist > details:not(:has(.detail > p)) > summary { page-break-after:auto; break-after:auto }
+  .report .ranklist .theme { font:640 11.65pt/1.35 var(--sans,sans-serif); color:#19211c }
+  .report .ranklist .rank, .report .ranklist .val {
+    min-width:0; color:#353d39; font:500 9pt/1.4 var(--sans,sans-serif); font-variant-numeric:tabular-nums;
+  }
+  .report .ranklist .rank small { font-size:8pt }
+  .report .ranklist .domain { font-size:8.9pt; color:#353d39 }
+  .report .ranklist .val { text-align:right }
+  .report .ranklist .detail { max-width:none; margin:0; padding:0 0 1.8mm; color:#252b27; font:400 9.55pt/1.53 var(--sans,sans-serif) }
+  .report .ranklist .detail > p { margin:.55mm 0 0; }
+  .report .ranklist .detail > p b { font-weight:620 }
+  .report .ranklist .detail:not(:has(> p)) { display:none }
+}
 </style></head><body>
 <a class="skip" href="#main">跳到正文</a>
 <header class="nav"><div class="wrap"><button data-act="home">首页</button><nav aria-label="辅助导航"><button data-act="about">测评说明</button></nav></div></header>
@@ -436,7 +652,7 @@ function compute(answers){
   const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   const domainKey = name => domains.find(d => d.name === name)?.key || 'neutral';
   const stamp = row => '<span class="sg-badge sg-'+domainKey(row.domain)+'">'+esc(row.domain)+'</span>';
-  const line = (title, body) => '<div class="sg-line"><strong>'+esc(title)+'</strong><p>'+esc(body)+'</p></div>';
+  const line = (title, body, style='') => '<div class="sg-line '+style+'"><strong>'+esc(title)+'</strong><p>'+esc(body)+'</p></div>';
 
   function exampleFor(name,answers) {
     if(!Array.isArray(answers)||answers.length!==180||!answers.every(n=>Number.isInteger(n)&&n>=0&&n<=4))return '';
@@ -450,14 +666,14 @@ function compute(answers){
     });
     if(!best)return '';
     const note='第 '+(best.q+1)+' 题，你选了“'+traceModel.labels[best.choice]+'”。按本页工作簿的计分公式，这个选择比“居中”给“'+name+'”多计 '+best.delta+' 个原始分。';
-    return line('本次作答举例',note);
+    return line('本次作答举例',note,'sg-evidence');
   }
   function deepReading(rows,answers) {
     return rows.map((row,i) => {
       const title = '<summary><span class="sg-rank">'+row.rank+'</span><span class="sg-name">'+esc(row.name)+'</span>'+stamp(row)+'<span class="sg-chevron" aria-hidden="true"></span></summary>';
-      return '<details class="sg-focus"'+(i===0?' open':'')+'>'+title+'<div class="sg-reading"><p class="sg-tag">'+esc(row.tag)+'</p>'
+      return '<details class="sg-focus sg-'+domainKey(row.domain)+'"'+(i===0?' open':'')+'>'+title+'<div class="sg-reading"><p class="sg-tag">'+esc(row.tag)+'</p>'
         +line('你可能怎样运用它',row.behavior)+line('容易忽略什么',row.caution)
-        +line('本周试一次',row.exercise)+line('回想一次亲身经历',actions[row.name].reflect)+exampleFor(row.name,answers)+'</div></details>';
+        +line('本周试一次',row.exercise,'sg-action')+line('回想一次亲身经历',actions[row.name].reflect)+exampleFor(row.name,answers)+'</div></details>';
     }).join('');
   }
   function focusRail(rows) {
@@ -488,6 +704,17 @@ function compute(answers){
         '<li class="'+(!flat&&r.rank<=10?'sg-emphasis':'')+'"><span aria-label="第 '+r.rank+' 名">'+r.rank+'</span>'+esc(r.name)+'</li>').join('')+'</ol></section>';
     });
     return '<section class="sg-section"><h2>四个领域</h2><p class="sg-intro">'+(flat?'数字是本次并列名次。':'数字是本次名次，加深显示排在前十的主题，并列主题一并计入。')+'</p><div class="sg-domains">'+groups.join('')+'</div></section>';
+  }
+  function renderSignal(rows,neutral=false) {
+    if(!Array.isArray(rows)||rows.length!==34)return '';
+    const ordered=rows.slice().sort((a,b)=>a.rank-b.rank);
+    if(neutral||ordered[0].rank===ordered.at(-1).rank){
+      return '<div class="sr-overview sr-flat"><span class="sr-caption">本次排序</span><strong>34 项并列</strong><p>所有主题得分相同，可以从熟悉的主题开始读。</p></div>';
+    }
+    const top=ordered.filter(r=>r.rank<=10);
+    const bars=top.map(r=>'<i class="sr-'+domainKey(r.domain)+'" title="'+esc('第 '+r.rank+' 位 · '+r.name+' · '+r.domain)+'"></i>').join('');
+    const legend=domains.map(d=>'<li class="sr-'+d.key+'"><strong>'+top.filter(r=>r.domain===d.name).length+'</strong><span>'+d.name+'</span></li>').join('');
+    return '<section class="sr-overview" aria-label="前十名的领域分布"><h2 class="sr-caption">前十名的领域分布</h2><div class="sr-bar" aria-hidden="true">'+bars+'</div><ol class="sr-counts">'+legend+'</ol>'+(top.length>10?'<p class="sr-ties">含并列，共 '+top.length+' 项</p>':'')+'</section>';
   }
   function renderOverview({rows,neutral=false,sameSide=false,answers=null}) {
     if(!Array.isArray(rows)||rows.length!==34||new Set(rows.map(r=>r.name)).size!==34||
@@ -523,7 +750,7 @@ function compute(answers){
     const choices=Array.from(wrapper.querySelectorAll('select'),s=>{const opt=s.selectedOptions[0];return opt?.value&&Object.hasOwn(actions,opt.value)?{name:opt.value,domain:opt.dataset.domain}:null;});
     wrapper.querySelector('.sg-pair-result').innerHTML=pairText(...choices);
   });
-  window.StrengthReport={renderOverview};
+  window.StrengthReport={renderOverview,renderSignal};
 })();</script><script>"use strict";
 const main=document.querySelector("#main");
 const dlg=document.querySelector("#dialog");
@@ -622,7 +849,7 @@ function reportScreen(){
  const neutral=ans.every(x=>x===2),sameSide=ans.every(x=>x<2)||ans.every(x=>x>2);
  const guideRows=r.order.map(t=>({name:MODEL.names[t],rank:r.ranks[t],score:r.score[t],...PROFILES[MODEL.names[t]]}));
  const guide=StrengthReport.renderOverview({rows:guideRows,neutral,sameSide,answers:ans});
- const info=example?"这是一份模拟答卷的 34 项优势报告。":"以下 34 项按你在本次答卷中的相对倾向排列。";
+ const info=example?"用一份模拟答卷，看看如何阅读自己的优势。":"从最靠前的主题，回看你做事时自然采用的方式。";
  const counts=new Map();for(const rank of r.ranks)counts.set(rank,(counts.get(rank)||0)+1);
  const rows=r.order.map(t=>{
   const name=MODEL.names[t],p=PROFILES[name],rank=r.ranks[t];
@@ -630,7 +857,7 @@ function reportScreen(){
   <div class="detail">${rank<=5 && !neutral && r.ranks.some(v=>v!==1)?`<button class="link noprint" data-sg-back="${escapeHtml(name)}">阅读${escapeHtml(name)}的详细解读</button>`:`<p><b>行为表现</b>　${p.behavior}</p><p><b>使用提醒</b>　${p.caution}</p><p><b>本周练习</b>　${p.exercise}</p>`}
   <details class="evidence" data-explain="${t}"><summary>查看得分依据</summary><div class="calc"></div></details></div></details>`;
  }).join("");
- return `<section class="wrap report"><header><h1>${example?"示例报告":"测评结果"}</h1><p>${info}</p><div class="report-actions">${example?bigButton("start","进入测评"):linkButton("review","回看作答")}${linkButton("print","打印 / PDF")}</div></header>
+ return `<section class="wrap report"><header class="sr-cover"><div class="sr-cover-intro"><p class="sr-kicker">180 道选择<span>·</span>34 项主题</p><h1>${example?"示例报告":"我的优势报告"}</h1><p class="sr-description">${info}</p><div class="report-actions noprint">${example?bigButton("start","进入测评"):linkButton("review","回看作答")}${linkButton("print","打印 / PDF")}</div></div>${StrengthReport.renderSignal(guideRows,neutral)}</header>
  ${guide}
  <h2>完整排名</h2><p class="report-foot">这 34 项按本次得分排列。靠后的主题也可以运用，展开任意一项可查看解读和得分依据。</p><div class="ranklist">${rows}</div><p class="report-foot">本页按 2012 年流传的工作簿计分，解读与练习为独立编写，与盖洛普官方结果的吻合程度尚未验证。</p><div class="report-actions noprint">${!example?linkButton("reset","换人作答"):""}${linkButton("about","计分说明")}</div></section>`;
 }
