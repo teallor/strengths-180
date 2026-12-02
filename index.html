@@ -242,6 +242,70 @@ footer :is(a,button) { min-height: 44px; display: inline-flex; align-items: cent
 
 #share-address{width:100%;margin:12px 0 4px;padding:10px;border:1px solid var(--rule);border-radius:8px;font:inherit;color:var(--ink)}
 
+
+/* Shared by the survey and the private report reader. */
+.sg-guide{color:#1d1d1f;font:inherit;font-size:1rem;line-height:1.65;text-align:left}
+.sg-guide .sg-section{margin:clamp(32px,5vw,64px) 0 0}
+.sg-guide h2{margin:0;font-size:clamp(1.42rem,2.8vw,2rem);line-height:1.28;letter-spacing:-.025em}
+.sg-guide h3{margin:0;font-size:1.03rem;line-height:1.4}
+.sg-guide .sg-intro{margin:8px 0 18px;max-width:48em;color:#565a62;font-size:.96rem}
+.sg-guide .sg-execution{--sg-tone:#684691;--sg-tint:#f2edf8}
+.sg-guide .sg-influence{--sg-tone:#9b4c14;--sg-tint:#fcf0e6}
+.sg-guide .sg-relationships{--sg-tone:#235f93;--sg-tint:#eaf2fa}
+.sg-guide .sg-thinking{--sg-tone:#22684f;--sg-tint:#e8f3ed}
+.sg-guide .sg-badge{font-size:.8rem;font-weight:560;color:var(--sg-tone);white-space:nowrap}
+.sg-guide .sg-badge::before{content:"";display:inline-block;width:7px;height:7px;border-radius:2px;background:var(--sg-tone);margin-right:5px;vertical-align:.08em}
+.sg-rail{display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:8px;margin:16px 0 23px}
+.sg-rail button{border:0;border-top:3px solid var(--sg-tone);border-radius:0;padding:8px 5px 7px;min-height:51px;text-align:left;color:#202124;background:white;font-family:inherit;cursor:pointer}
+.sg-rail button:hover,.sg-rail button:focus-visible{background:var(--sg-tint)}
+.sg-rail small{display:block;font-size:.75rem;font-weight:500;color:#62636b}.sg-rail b{font-size:1.06rem}
+.sg-guide .sg-focuses{border-top:1px solid #cfd2d8}
+.sg-guide .sg-focus{margin:0;padding:0;border:0;border-bottom:1px solid #dedfe3;border-radius:0;background:transparent}
+.sg-guide .sg-focus summary{min-height:54px;margin:0;padding:10px 2px;display:grid;grid-template-columns:2.1em 1fr auto 15px;align-items:center;gap:8px;list-style:none;cursor:pointer;color:inherit}
+.sg-guide .sg-focus summary::-webkit-details-marker{display:none}
+.sg-guide .sg-name{font-size:1.16rem;font-weight:620}
+.sg-guide .sg-rank{font-variant-numeric:tabular-nums;font-size:.9rem;color:#606470}
+.sg-chevron{width:8px;height:8px;border-right:1.5px solid #626570;border-bottom:1.5px solid #626570;transform:rotate(45deg);justify-self:center}
+.sg-focus[open] .sg-chevron{transform:rotate(225deg)}
+.sg-guide .sg-reading{padding:0 2px 20px min(4vw,2.65em);max-width:54em}
+.sg-guide .sg-tag{margin:0 0 14px;font-size:1.12rem;font-weight:560;color:#22252a}
+.sg-guide .sg-line{display:grid;grid-template-columns:minmax(7em,9em) minmax(0,1fr);align-items:baseline;gap:6px 15px;margin:10px 0}
+.sg-guide .sg-line strong{color:#50535d;font-size:.89rem;font-weight:570}
+.sg-guide .sg-line p{margin:0;line-height:1.65;color:#2f3137;overflow-wrap:anywhere}
+.sg-guide .sg-pickers{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 14px}
+.sg-guide .sg-pickers label{display:grid;gap:4px;font-weight:500;font-size:.84rem;color:#53565c;flex:0 1 11rem;min-width:6em}
+.sg-guide select{display:block;width:100%;min-height:44px;border:1px solid #bfc3ca;border-radius:8px;padding:6px 10px;font:inherit;font-size:1rem;color:#23252b;background:#fff}
+.sg-guide .sg-pair-result{padding:15px 20px;border-radius:12px;background:#f5f6f8}
+.sg-guide .sg-steps,.sg-guide .sg-next,.sg-guide .sg-domain ol{list-style:none;margin:0;padding:0}
+.sg-guide .sg-steps li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:8px;align-items:baseline;padding:3px 0}
+.sg-guide .sg-steps{padding-bottom:10px;margin-bottom:11px;border-bottom:1px solid #d9dce2}
+.sg-guide .sg-pair-prompt{margin:0;color:#565a62}
+.sg-guide .sg-next li{display:grid;grid-template-columns:2em 4.6em minmax(0,1fr);gap:6px;padding:11px 0;border-top:1px solid #dedfe3;align-items:baseline}
+.sg-guide .sg-domains{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(9px,2vw,20px)}
+.sg-guide .sg-domain{margin:0;border:0;border-top:3px solid var(--sg-tone);padding:10px 0 0;min-width:0}
+.sg-guide .sg-domain h3{color:var(--sg-tone)}
+.sg-guide .sg-domain p{font-size:.84rem;margin:5px 0 12px;color:#5d6068;line-height:1.55}
+.sg-guide .sg-domain li{display:flex;align-items:baseline;gap:6px;padding:3px 6px;margin:2px 0;font-size:.88rem;border-radius:4px}
+.sg-guide .sg-domain li span{min-width:1.7em;text-align:right;font-size:.82rem;font-variant-numeric:tabular-nums}
+.sg-guide .sg-emphasis{color:var(--sg-tone);background:var(--sg-tint);font-weight:600}
+@media(max-width:670px){
+ .sg-guide .sg-domains{grid-template-columns:repeat(2,minmax(0,1fr));gap:21px 12px}
+ .sg-guide .sg-reading{padding:0 0 15px}
+ .sg-guide .sg-line{grid-template-columns:1fr;gap:1px;margin:12px 0}
+ .sg-guide .sg-pickers{flex-wrap:nowrap}
+ .sg-guide .sg-rail{grid-template-columns:repeat(auto-fit,minmax(50px,1fr));gap:5px}
+ .sg-guide .sg-pair-result{padding:12px 13px}
+}
+@media print{
+ .sg-guide{font-size:10pt;color:#111}.sg-guide h2,.sg-guide h3,.sg-guide summary{break-after:avoid}
+ .sg-guide .sg-section{margin-top:16pt}.sg-guide .sg-rail,.sg-guide .sg-pickers,.sg-guide .sg-chevron{display:none}
+ .sg-guide .sg-focus{break-inside:avoid}.sg-guide .sg-focus summary{min-height:0;padding:5pt 0;grid-template-columns:2em 1fr auto}
+ .sg-guide .sg-reading{padding:0 0 4pt 2em}.sg-guide .sg-line{display:block;margin:4pt 0}
+ .sg-guide .sg-pair-result{background:none;border:1px solid #ccd0d4}
+ .sg-guide .sg-domains{grid-template-columns:repeat(4,minmax(0,1fr));break-inside:avoid}
+ .sg-guide .sg-domain li{margin:0;padding:1pt 2pt}
+ .sg-guide .sg-emphasis,.sg-guide .sg-domain{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
 </style></head><body>
 <a class="skip" href="#main">跳到正文</a>
 <header class="nav"><div class="wrap"><button data-act="home">首页</button><nav aria-label="辅助导航"><button data-act="about">测评说明</button></nav></div></header>
@@ -358,7 +422,109 @@ function compute(answers){
  for(let k=0;k<order.length;k++){const i=order[k],j=order[k-1];ranks[i]=k>0&&raw[i]*MODEL.denoms[j]===raw[j]*MODEL.denoms[i]?ranks[j]:k+1;}
  return {order,raw,ranks,score:raw.map((v,i)=>v/MODEL.denoms[i])};
 }
-</script><script>"use strict";
+</script><script>(() => {
+  'use strict';
+  const traceModel = {"names":["成就","行动","适应","分析","统筹","信仰","统率","沟通","竞争","关联","回顾","审慎","伯乐","纪律","体谅","公平","专注","前瞻","和谐","理念","包容","个别","搜集","思维","学习","完美","积极","交往","责任","排难","自信","追求","战略","取悦"],"labels":["特别同意 A","比较同意 A","居中","比较同意 B","特别同意 B"],"weights":[[[[5,3],[14,3],[27,3],[29,3]],[[5,2],[14,2],[27,2],[29,2]],[[3,1],[5,1],[14,1],[24,1],[27,1],[29,1]],[[3,2],[24,2]],[[3,3],[24,3]]],[[[17,3]],[[17,2]],[[10,1],[17,1]],[[10,2]],[[10,3]]],[[[33,3]],[[33,2]],[[31,1],[33,1]],[[31,2]],[[31,3]]],[[[0,3],[8,3],[25,3]],[[0,2],[8,2],[25,2]],[[0,1],[8,1],[24,1],[25,1]],[[24,2]],[[24,3]]],[[[0,3]],[[0,2]],[[0,1],[28,1]],[[28,2]],[[28,3]]],[[[25,3]],[[25,2]],[[25,1],[31,1]],[[31,2]],[[31,3]]],[[[5,3],[14,3],[15,3],[33,3]],[[5,2],[14,2],[15,2],[33,2]],[[3,1],[4,1],[5,1],[6,1],[11,1],[14,1],[15,1],[32,1],[33,1]],[[3,2],[4,2],[6,2],[11,2],[32,2]],[[3,3],[4,3],[6,3],[11,3],[32,3]]],[[[14,3],[21,3]],[[14,2],[21,2]],[[14,1],[15,1],[20,1],[21,1]],[[15,2],[20,2]],[[15,3],[20,3]]],[[[11,3]],[[11,2]],[[11,1],[33,1]],[[33,2]],[[33,3]]],[[[26,3]],[[26,2]],[[26,1],[30,1]],[[30,2]],[[30,3]]],[[[20,3],[27,3]],[[20,2],[27,2]],[[20,1],[23,1],[27,1],[30,1]],[[23,2],[30,2]],[[23,3],[30,3]]],[[[12,3]],[[12,2]],[[6,1],[12,1]],[[6,2]],[[6,3]]],[[[5,3]],[[5,2]],[[5,1],[25,1]],[[25,2]],[[25,3]]],[[[27,3]],[[27,2]],[[6,1],[27,1]],[[6,2]],[[6,3]]],[[[6,3]],[[6,2]],[[6,1],[14,1]],[[14,2]],[[14,3]]],[[[17,3]],[[17,2]],[[5,1],[17,1]],[[5,2]],[[5,3]]],[[[11,3]],[[11,2]],[[11,1],[25,1],[31,1]],[[25,2],[31,2]],[[25,3],[31,3]]],[[[17,3]],[[17,2]],[[17,1],[31,1],[32,1]],[[31,2],[32,2]],[[31,3],[32,3]]],[[[26,3]],[[26,2]],[[18,1],[26,1]],[[18,2]],[[18,3]]],[[[1,3]],[[1,2]],[[1,1],[11,1]],[[11,2]],[[11,3]]],[[[16,3]],[[16,2]],[[2,1],[16,1]],[[2,2]],[[2,3]]],[[[9,3]],[[9,2]],[[2,1],[9,1]],[[2,2]],[[2,3]]],[[[7,3]],[[7,2]],[[7,1],[14,1]],[[14,2]],[[14,3]]],[[[12,3],[26,3],[33,3]],[[12,2],[26,2],[33,2]],[[0,1],[12,1],[26,1],[31,1],[33,1]],[[0,2],[31,2]],[[0,3],[31,3]]],[[[8,3]],[[8,2]],[[8,1],[27,1]],[[27,2]],[[27,3]]],[[[9,3]],[[9,2]],[[9,1],[19,1],[23,1],[32,1]],[[19,2],[23,2],[32,2]],[[19,3],[23,3],[32,3]]],[[[11,3],[26,3]],[[11,2],[26,2]],[[3,1],[11,1],[26,1]],[[3,2]],[[3,3]]],[[[0,3],[6,3],[31,3]],[[0,2],[6,2],[31,2]],[[0,1],[6,1],[12,1],[31,1]],[[12,2]],[[12,3]]],[[[6,3]],[[6,2]],[[6,1],[18,1]],[[6,-2],[18,2]],[[6,-3],[18,3]]],[[[14,3],[21,3]],[[14,2],[21,2]],[[5,1],[14,1],[15,1],[21,1]],[[5,2],[15,2]],[[5,3],[15,3]]],[[[12,3]],[[12,2]],[[12,1],[26,1]],[[26,2]],[[26,3]]],[[[26,3]],[[26,2]],[[4,1],[11,1],[26,1],[32,1]],[[4,2],[11,2],[32,2]],[[4,3],[11,3],[32,3]]],[[[18,3],[20,3]],[[18,2],[20,2]],[[4,1],[12,1],[18,1],[20,1],[29,1],[33,1]],[[4,2],[12,2],[29,2],[33,2]],[[4,3],[12,3],[29,3],[33,3]]],[[[10,3]],[[10,2]],[[2,1],[10,1]],[[2,2]],[[2,3]]],[[[17,3]],[[17,2]],[[1,1],[17,1]],[[1,2]],[[1,3]]],[[[5,3]],[[5,2]],[[2,1],[5,1]],[[2,2]],[[2,3]]],[[[31,3]],[[31,2]],[[28,1],[31,1]],[[28,2]],[[28,3]]],[[[1,3],[6,3]],[[1,2],[6,2]],[[1,1],[3,1],[6,1]],[[3,2]],[[3,3]]],[[[7,3],[14,3]],[[7,2],[14,2]],[[7,1],[14,1],[33,1]],[[33,2]],[[33,3]]],[[[19,3]],[[19,2]],[[1,1],[19,1]],[[1,2]],[[1,3]]],[[[21,3]],[[21,2]],[[21,1],[26,1]],[[26,2]],[[26,3]]],[[[2,3],[30,3]],[[2,2],[30,2]],[[2,1],[3,1],[11,1],[22,1],[30,1]],[[3,2],[11,2],[22,2]],[[3,3],[11,3],[22,3]]],[[[3,3],[11,3]],[[3,2],[11,2]],[[3,1],[9,1],[11,1]],[[9,2]],[[9,3]]],[[[7,3]],[[7,2]],[[7,1],[29,1],[32,1]],[[29,2],[32,2]],[[29,3],[32,3]]],[[[1,3]],[[1,2]],[[1,1],[23,1]],[[23,2]],[[23,3]]],[[[30,3]],[[30,2]],[[0,1],[30,1]],[[0,2]],[[0,3]]],[[[1,3]],[[1,2]],[[1,1],[19,1],[23,1]],[[19,2],[23,2]],[[19,3],[23,3]]],[[[1,3]],[[1,2]],[[1,1],[6,1],[30,1]],[[6,2],[30,2]],[[6,3],[30,3]]],[[[27,3]],[[27,2]],[[22,1],[23,1],[24,1],[27,1]],[[22,2],[23,2],[24,2]],[[22,3],[23,3],[24,3]]],[[[13,3]],[[13,2]],[[2,1],[13,1],[18,1]],[[2,2],[18,2]],[[2,3],[18,3]]],[[[17,3]],[[17,2]],[[11,1],[17,1],[32,1]],[[11,2],[32,2]],[[11,3],[32,3]]],[[[15,3],[18,3]],[[15,2],[18,2]],[[11,1],[15,1],[18,1]],[[11,2]],[[11,3]]],[[[9,3]],[[9,2]],[[8,1],[9,1],[31,1]],[[8,2],[31,2]],[[8,3],[31,3]]],[[[10,3]],[[10,2]],[[10,1],[17,1]],[[17,2]],[[17,3]]],[[[3,3],[10,3],[23,3],[25,3]],[[3,2],[10,2],[23,2],[25,2]],[[3,1],[10,1],[17,1],[23,1],[25,1],[26,1]],[[17,2],[26,2]],[[17,3],[26,3]]],[[],[],[[10,1],[25,1]],[[10,2],[25,2]],[[10,3],[25,3]]],[[[13,3]],[[13,2]],[[2,1],[13,1]],[[2,2]],[[2,3]]],[[[21,3]],[[21,2]],[[13,1],[15,1],[21,1]],[[13,2],[15,2]],[[13,3],[15,3]]],[[[9,3]],[[9,2]],[[6,1],[9,1]],[[6,2]],[[6,3]]],[[[26,3]],[[26,2]],[[13,1],[26,1]],[[13,2]],[[13,3]]],[[[26,3]],[[26,2]],[[9,1],[26,1]],[[9,2]],[[9,3]]],[[[9,3],[18,3],[20,3],[22,3]],[[9,2],[18,2],[20,2],[22,2]],[[4,1],[6,1],[9,1],[18,1],[20,1],[22,1],[32,1]],[[4,2],[6,2],[32,2]],[[4,3],[6,3],[32,3]]],[[[15,3]],[[15,2]],[[15,1],[21,1]],[[21,2]],[[21,3]]],[[[22,3]],[[22,2]],[[22,1],[23,1]],[[23,2]],[[23,3]]],[[[26,3]],[[26,2]],[[11,1],[26,1]],[[11,2]],[[11,3]]],[[[0,3],[8,3],[25,3],[31,3]],[[0,2],[8,2],[25,2],[31,2]],[[0,1],[8,1],[24,1],[25,1],[26,1],[31,1]],[[24,2],[26,2]],[[24,3],[26,3]]],[[[18,3],[21,3],[27,3]],[[18,2],[21,2],[27,2]],[[15,1],[18,1],[21,1],[27,1]],[[15,2]],[[15,3]]],[[[11,3]],[[11,2]],[[11,1],[30,1]],[[30,2]],[[30,3]]],[[[14,3],[18,3],[21,3]],[[14,2],[18,2],[21,2]],[[7,1],[14,1],[18,1],[20,1],[21,1],[33,1]],[[7,2],[20,2],[33,2]],[[7,3],[20,3],[33,3]]],[[[21,3],[22,3]],[[21,2],[22,2]],[[11,1],[21,1],[22,1]],[[11,2]],[[11,3]]],[[[30,3]],[[30,2]],[[3,1],[11,1],[30,1],[32,1]],[[3,2],[11,2],[32,2]],[[3,3],[11,3],[32,3]]],[[[2,3]],[[2,2]],[[2,1],[4,1]],[[4,2]],[[4,3]]],[[[14,3]],[[14,2]],[[14,1],[33,1]],[[33,2]],[[33,3]]],[[[2,3],[16,3]],[[2,2],[16,2]],[[2,1],[16,1],[17,1],[32,1]],[[17,2],[32,2]],[[17,3],[32,3]]],[[[13,3],[16,3],[17,3]],[[13,2],[16,2],[17,2]],[[2,1],[13,1],[16,1],[17,1]],[[2,2]],[[2,3]]],[[],[],[[16,1],[23,1],[24,1]],[[16,2],[23,2],[24,2]],[[16,3],[23,3],[24,3]]],[[[13,3]],[[13,2]],[[13,1],[20,1],[27,1]],[[20,2],[27,2]],[[20,3],[27,3]]],[[[3,3],[9,3]],[[3,2],[9,2]],[[3,1],[9,1],[23,1]],[[23,2]],[[23,3]]],[[[4,3],[13,3],[16,3]],[[4,2],[13,2],[16,2]],[[2,1],[4,1],[13,1],[16,1],[26,1]],[[2,2],[26,2],[29,2]],[[2,3],[26,3],[29,3]]],[[[5,3]],[[5,2]],[[5,1],[29,1]],[[29,2]],[[29,3]]],[[[6,3]],[[6,2]],[[6,1],[14,1]],[[14,2]],[[14,3]]],[[[7,3],[10,3]],[[7,2],[10,2]],[[7,1],[10,1],[12,1],[29,1]],[[12,2]],[[12,3]]],[[[7,3]],[[7,2]],[[7,1],[23,1]],[[23,2]],[[23,3]]],[[[8,3],[25,3]],[[8,2],[25,2]],[[1,1],[8,1],[25,1]],[[1,2]],[[1,3]]],[[[1,3],[3,3],[22,3]],[[1,2],[3,2],[22,2]],[[1,1],[3,1],[19,1],[22,1],[32,1]],[[19,2],[32,2]],[[19,3],[32,3]]],[[[0,3],[8,3],[22,3],[24,3],[31,3]],[[0,2],[8,2],[22,2],[24,2],[31,2]],[[0,1],[8,1],[22,1],[24,1],[25,1],[31,1]],[[25,2]],[[25,3]]],[[[4,3]],[[4,2]],[[4,1],[5,1]],[[5,2]],[[5,3]]],[[[7,3],[27,3],[33,3]],[[7,2],[27,2],[33,2]],[[7,1],[18,1],[20,1],[27,1],[33,1]],[[18,2],[20,2]],[[18,3],[20,3]]],[[[19,3]],[[19,2]],[[7,1],[19,1],[27,1],[33,1]],[[7,2],[27,2],[33,2]],[[7,3],[27,3],[33,3]]],[[[24,3]],[[24,2]],[[1,1],[22,1],[24,1]],[[1,2],[22,2]],[[1,3],[22,3]]],[[[11,-3],[13,3],[15,3]],[[11,-2],[13,2],[15,2]],[[11,1],[13,1],[15,1]],[[11,2]],[[11,3]]],[[[14,3],[21,3]],[[14,2],[21,2]],[[14,1],[15,1],[21,1]],[[15,2]],[[15,3]]],[[[28,3],[31,3]],[[28,2],[31,2]],[[25,1],[28,1],[31,1]],[[25,2]],[[25,3]]],[[[1,3],[28,3]],[[1,2],[28,2]],[[1,1],[4,1],[6,1],[28,1]],[[4,2],[6,2]],[[4,3],[6,3]]],[[[7,3],[33,3]],[[7,2],[33,2]],[[7,1],[14,1],[33,1]],[[14,2]],[[14,3]]],[[[32,3]],[[32,2]],[[1,1],[32,1]],[[1,2]],[[1,3]]],[[[2,3]],[[2,2]],[[2,1],[5,1],[13,1]],[[5,2],[13,2]],[[5,3],[13,3]]],[[],[],[[30,1]],[[30,2]],[[30,3]]],[[[13,3]],[[13,2]],[[7,1],[13,1],[26,1]],[[7,2],[26,2]],[[7,3],[26,3]]],[[[1,3]],[[1,2]],[[1,1],[17,1],[32,1]],[[17,2],[32,2]],[[17,3],[32,3]]],[[[30,3],[31,3]],[[30,2],[31,2]],[[12,1],[30,1],[31,1]],[[12,2]],[[12,3]]],[[[11,3]],[[11,2]],[[11,1],[27,1]],[[27,2]],[[27,3]]],[[[11,3],[27,3]],[[11,2],[27,2]],[[11,1],[27,1]],[],[]],[[[6,3],[28,3]],[[6,2],[28,2]],[[0,1],[6,1],[28,1]],[[0,2]],[[0,3]]],[[[33,3]],[[33,2]],[[11,1],[33,1]],[[11,2]],[[11,3]]],[[[16,3],[24,3]],[[16,2],[24,2]],[[16,1],[24,1]],[[16,-2]],[[16,-3]]],[[[11,3]],[[11,2]],[[11,1],[33,1]],[[33,2]],[[33,3]]],[[[22,3]],[[22,2]],[[5,1],[22,1]],[[5,2]],[[5,3]]],[[[0,3]],[[0,2]],[[0,1],[26,1]],[[26,2]],[[26,3]]],[[[19,3]],[[19,2]],[[0,1],[19,1]],[[0,2]],[[0,3]]],[[[23,3]],[[23,2]],[[23,1],[27,1]],[[27,2]],[[27,3]]],[[[17,3]],[[17,2]],[[3,1],[9,1],[10,1],[17,1]],[[3,2],[9,2],[10,2]],[[3,3],[9,3],[10,3]]],[[[9,3]],[[9,2]],[[9,1],[30,1]],[[30,2]],[[30,3]]],[[[27,3]],[[27,2]],[[16,1],[27,1]],[[16,2]],[[16,3]]],[[[20,3]],[[20,2]],[[13,1],[20,1]],[[13,2]],[[13,3]]],[[[20,3]],[[20,2]],[[20,1],[28,1]],[[28,2]],[[28,3]]],[[[31,3]],[[31,2]],[[13,1],[31,1]],[[13,2]],[[13,3]]],[[[7,3]],[[7,2]],[[7,1],[12,1],[29,1]],[[12,2],[29,2]],[[12,3],[29,3]]],[[],[],[[5,1],[28,1]],[[5,2],[28,2]],[[5,3],[28,3]]],[[[22,3]],[[22,2]],[[22,1],[30,1]],[[30,2]],[[30,3]]],[[[31,3]],[[31,2]],[[26,1],[31,1]],[[26,2]],[[26,3]]],[[[2,3]],[[2,2]],[[2,1],[13,1],[28,1]],[[13,2],[28,2]],[[13,3],[28,3]]],[[[12,3],[20,3]],[[12,2],[20,2]],[[12,1],[20,1]],[],[]],[[[27,3]],[[27,2]],[[27,1],[30,1]],[[30,2]],[[30,3]]],[[[10,3]],[[10,2]],[[0,1],[10,1],[17,1]],[[0,2],[17,2]],[[0,3],[17,3]]],[[[4,3],[28,3],[29,3]],[[4,2],[28,2],[29,2]],[[4,1],[28,1],[29,1]],[],[]],[[[2,3]],[[2,2]],[[2,1],[5,1],[28,1]],[[5,2],[28,2]],[[5,3],[28,3]]],[[[5,3],[24,3]],[[5,2],[24,2]],[[5,1],[24,1],[31,1]],[[31,2]],[[31,3]]],[[[14,3],[15,3]],[[14,2],[15,2]],[[14,1],[15,1],[28,1]],[[28,2]],[[28,3]]],[[[16,3]],[[16,2]],[[10,1],[16,1]],[[10,2]],[[10,3]]],[[[18,3],[24,3]],[[18,2],[24,2]],[[0,1],[18,1],[24,1],[31,1]],[[0,2],[31,2]],[[0,3],[31,3]]],[[[24,3]],[[24,2]],[[24,1],[31,1]],[[31,2]],[[31,3]]],[[[3,3],[31,3],[32,3]],[[3,2],[31,2],[32,2]],[[1,1],[3,1],[31,1],[32,1]],[[1,2]],[[1,3]]],[[[3,3],[9,3],[10,3]],[[3,2],[9,2],[10,2]],[[0,1],[3,1],[9,1],[10,1]],[[0,2]],[[0,3]]],[[[22,3]],[[22,2]],[[22,1],[25,1]],[[25,2]],[[25,3]]],[[[19,3]],[[19,2]],[[0,1],[19,1],[29,1]],[[0,2],[29,2]],[[0,3],[29,3]]],[[[15,3],[20,3],[33,3]],[[15,2],[20,2],[33,2]],[[12,1],[15,1],[20,1],[21,1],[25,1],[33,1]],[[12,2],[21,2],[25,2]],[[12,3],[21,3],[25,3]]],[[[8,3]],[[8,2]],[[8,1],[17,1],[29,1],[32,1]],[[17,2],[29,2],[32,2]],[[17,3],[29,3],[32,3]]],[[[8,3],[15,3],[29,3]],[[8,2],[15,2],[29,2]],[[7,1],[8,1],[9,1],[15,1],[18,1],[20,1],[27,1],[29,1]],[[7,2],[9,2],[18,2],[20,2],[27,2]],[[7,3],[9,3],[18,3],[20,3],[27,3]]],[[[3,3],[10,3],[29,3]],[[3,2],[10,2],[29,2]],[[0,1],[3,1],[10,1],[16,2],[23,1],[24,1],[25,1],[29,1]],[[0,2],[16,4],[23,2],[24,2],[25,2]],[[0,3],[16,6],[23,3],[24,3],[25,3]]],[[[12,3],[21,3],[25,3]],[[12,2],[21,2],[25,2]],[[12,1],[15,1],[21,1],[25,1]],[[15,2]],[[15,3]]],[[],[],[],[],[]],[[],[],[[0,1],[8,1],[13,1],[28,1],[32,1]],[[0,2],[8,2],[13,2],[28,2],[32,2]],[[0,3],[8,3],[13,3],[28,3],[32,3]]],[[[1,3]],[[1,2]],[[1,1],[28,1]],[[28,2]],[[28,3]]],[[[7,3],[8,3],[9,3],[14,3],[15,3],[18,3],[20,3],[33,3]],[[7,2],[8,2],[9,2],[14,2],[15,2],[18,2],[20,2],[33,2]],[[7,1],[8,1],[9,1],[11,1],[12,1],[14,1],[15,1],[18,1],[20,1],[21,1],[22,1],[33,1]],[[11,2],[12,2],[21,2],[22,2]],[[11,3],[12,3],[21,3],[22,3]]],[[[22,3]],[[22,2]],[[16,1],[22,1],[23,1],[25,1]],[[16,2],[23,2],[25,2]],[[16,3],[23,3],[25,3]]],[[[2,3],[3,3],[14,3],[18,3]],[[2,2],[3,2],[14,2],[18,2]],[[2,1],[3,1],[4,1],[14,1],[18,1],[19,1],[30,1]],[[4,2],[19,2],[30,2]],[[4,3],[19,3],[30,3]]],[[[16,3],[29,3]],[[16,2],[29,2]],[[16,1],[29,1]],[],[]],[[[0,3],[8,3],[25,3],[30,3]],[[0,2],[8,2],[25,2],[30,2]],[[0,1],[8,1],[24,1],[25,1],[30,1]],[[24,2]],[[24,3]]],[[[4,3],[8,3],[19,3],[32,3]],[[4,2],[8,2],[19,2],[32,2]],[[4,1],[8,1],[18,1],[19,1],[32,1]],[[18,2]],[[18,3]]],[[[4,3]],[[4,2]],[[4,1],[16,1]],[[16,2]],[[16,3]]],[[[2,3],[7,3],[9,3],[20,3],[21,3],[22,3]],[[2,2],[7,2],[9,2],[20,2],[21,2],[22,2]],[[2,1],[7,1],[9,1],[20,1],[21,1],[22,1],[23,1],[31,1]],[[4,2],[23,2],[31,2]],[[4,3],[23,3],[31,3]]],[[[6,3],[19,3],[32,3]],[[6,2],[19,2],[32,2]],[[1,1],[4,1],[6,1],[19,1],[29,1],[32,1]],[[1,2],[29,2]],[[1,3],[29,3]]],[[[16,3]],[[16,2]],[[6,1],[16,1],[19,1],[32,1]],[[6,2],[19,2],[32,2]],[[6,3],[19,3],[32,3]]],[[[19,3],[23,3],[24,3]],[[19,2],[23,2],[24,2]],[[8,1],[19,1],[23,1],[24,1]],[[8,2]],[[8,3]]],[[[19,3]],[[19,2]],[[1,1],[19,1]],[[1,2]],[[1,3]]],[[[7,3]],[[7,2]],[[3,1],[7,1]],[[3,2]],[[3,3]]],[[[19,3],[23,3]],[[19,2],[23,2]],[[1,1],[19,1],[23,1]],[[1,2]],[[1,3]]],[[[18,3]],[[18,2]],[[18,1],[20,1]],[[20,2]],[[20,3]]],[[[0,3],[5,3],[28,3],[29,3]],[[0,2],[5,2],[28,2],[29,2]],[[0,1],[3,1],[5,1],[28,1],[29,1]],[[3,2]],[[3,3]]],[[[19,3],[23,3],[24,3]],[[19,2],[23,2],[24,2]],[[19,1],[23,1],[24,1]],[],[]],[[[13,3]],[[13,2]],[[5,1],[13,1],[28,1]],[[5,2],[28,2]],[[5,3],[28,3]]],[[[19,3],[28,3]],[[19,2],[28,2]],[[16,1],[19,1],[28,1]],[[16,2]],[[16,3]]],[[[19,3],[23,3]],[[19,2],[23,2]],[[9,1],[19,1],[20,1],[21,1],[23,1]],[[9,2],[20,2],[21,2]],[[9,3],[20,3],[21,3]]],[[[3,3],[16,3],[23,3]],[[3,2],[16,2],[23,2]],[[3,1],[16,1],[19,1],[23,1]],[[19,2]],[[19,3]]],[[[3,3]],[[3,2]],[[3,1],[24,1]],[[24,2]],[[24,3]]],[[[0,3],[8,3],[21,3]],[[0,2],[8,2],[21,2]],[[0,1],[8,1],[13,1],[15,1],[21,1]],[[13,2],[15,2]],[[13,3],[15,3]]],[[[5,3]],[[5,2]],[[5,1],[30,1],[32,1]],[[30,2],[32,2]],[[30,3],[32,3]]],[[[23,3]],[[23,2]],[[9,1],[18,1],[20,1],[23,1]],[[9,2],[18,2],[20,2]],[[9,3],[18,3],[20,3]]],[[[25,3]],[[25,2]],[[9,1],[25,1]],[[9,2]],[[9,3]]],[[[30,3]],[[30,2]],[[5,1],[30,1]],[[5,2]],[[5,3]]],[[[10,3]],[[10,2]],[[10,1],[17,1]],[[17,2]],[[17,3]]],[[[10,3],[12,3]],[[10,2],[12,2]],[[8,1],[10,1],[12,1],[22,1],[29,1]],[[8,2],[22,2],[29,2]],[[8,3],[22,3],[29,3]]],[[[4,3]],[[4,2]],[[4,1],[12,1]],[[12,2]],[[12,3]]],[[[2,3],[4,3]],[[2,2],[4,2]],[[2,1],[4,1],[13,1],[15,1]],[[13,2],[15,2]],[[13,3],[15,3]]],[[[10,3]],[[10,2]],[[10,1],[17,1]],[[17,2]],[[17,3]]],[[[10,3],[12,3],[22,3]],[[10,2],[12,2],[22,2]],[[7,1],[10,1],[12,1],[17,1],[22,1]],[[7,2],[12,2],[17,2]],[[7,3],[12,3],[17,3]]],[[[27,3]],[[27,2]],[[27,1],[33,1]],[[33,2]],[[33,3]]],[[[32,3]],[[32,2]],[[2,1],[22,1],[32,1]],[[2,2],[22,2]],[[2,3],[22,3]]],[[[29,3],[30,3]],[[29,2],[30,2]],[[9,1],[12,1],[21,1],[29,1],[30,1]],[[9,2],[12,2],[21,2]],[[9,3],[12,3],[21,3]]]]};
+  const actions = {"成就":{"move":"把一项拖了两次的收尾工作做完","reflect":"上次你一口气做完几件事，哪一件交出去之后别人马上就用上了？"},"专注":{"move":"把偏离当前目标的请求移出本轮任务","reflect":"回想最近有人临时加任务的那天，你保住的那段时间最后换来了什么进展？"},"纪律":{"move":"给每次交接留出固定的核对时间","reflect":"最近一次事情多到顾不过来时，你平日的哪个固定步骤帮你少漏了一件事？"},"公平":{"move":"用同一项标准复核最后两份申请","reflect":"上一次你把同一条规则用在熟人和新人身上，当事人怎么评价那个结果？"},"信仰":{"move":"把最看重的原则写成一条验收条件","reflect":"最近一次在省事和守住原则之间做选择，后来发生的哪件事让你重新看待当时的决定？"},"责任":{"move":"亲自通知会受延期影响的接手人","reflect":"回想一次没能照原约定交付的经历，你做的哪件事最有助于对方重新安排？"},"审慎":{"move":"给最难挽回的一步安排事前复核","reflect":"上一次你提议缓一缓时，多出来的检查时间究竟查出了什么？"},"排难":{"move":"沿着一条出错记录倒查最早的异常","reflect":"最近一次故障消失后，什么迹象让你判断它已经修好，或只是暂时没再出现？"},"统筹":{"move":"把空出的时段留给材料已经备齐的小组","reflect":"上次临时换了人手或场地，哪个原本在等的环节最先动了起来？"},"行动":{"move":"用手边的材料搭出一个可操作的样件","reflect":"最近一次你带头先试，哪项现场反馈改变了大家原先的猜测？"},"统率":{"move":"把大家一直回避的分歧当面说清","reflect":"回想你在僵局中站出来的那次，之后有人能把原先没敢提的意见说出来吗？"},"自信":{"move":"在没有先例时独立定下一个可逆选择","reflect":"上次没有人能替你拿主意时，后来哪个具体结果最能帮助你检验当初的判断？"},"追求":{"move":"选一件最能影响使用者做法的事投入精力","reflect":"你最近投入很多心力的一项成果，后来被谁用在了一个真正要紧的决定上？"},"竞争":{"move":"挑一份同类成品作为这次要超越的标杆","reflect":"最近一次遇到表现更好的同伴，你随后改动的哪个细节实际缩小了差距？"},"完美":{"move":"把成品中最受欢迎的一处再打磨一遍","reflect":"最近一次你把已经不错的成果又改了一轮，使用者有没有注意到你最用心的地方？"},"沟通":{"move":"用一个亲历的小故事讲清抽象要求","reflect":"上次你讲完一个新想法，听的人后来用什么话把它转述给了第三个人？"},"取悦":{"move":"用现场的一件小事和新面孔搭上话","reflect":"回想上次结识陌生伙伴，对方是在哪个话题之后开始主动跟你交谈的？"},"适应":{"move":"根据刚出现的条件调整下一步安排","reflect":"最近一次计划被打乱，你临时抓住的哪个机会让事情仍有了进展？"},"积极":{"move":"为刚做成的一个小环节组织简短庆祝","reflect":"上次你想让低落的同伴打起精神，对方的哪个反应告诉你当时的鼓励是否合适？"},"伯乐":{"move":"把刚练熟的一步交给对方独立负责","reflect":"你最近陪过的一位初学者，第一次在哪件事上不再需要你提醒？"},"个别":{"move":"按各人的习惯分配同一任务里的角色","reflect":"上次你为某个人改了分工，有什么变化说明这项安排更适合他？"},"体谅":{"move":"找个安静时刻向对方核实那份迟疑","reflect":"上次你察觉对方情绪有变，他亲口说出的感受和你当时的猜测相差多远？"},"交往":{"move":"和熟悉的搭档私下谈一件彼此在意的难事","reflect":"回想和老搭档最近的一次深谈，之后你们在合作中多说清了哪件原本会略过的事？"},"关联":{"move":"找出成果背后一位很少被提起的贡献者","reflect":"最近一次你发现两拨人的工作彼此相连，这个发现后来改变了谁的一项做法？"},"和谐":{"move":"从争执中找出双方都愿意先试的做法","reflect":"上一次你促成共识，散会后哪一步得到了原来意见相左的双方的支持？"},"包容":{"move":"把讨论材料提前交给还没参与的人","reflect":"上次你为一位边缘成员留出位置，他后来在哪个环节真正参与了决定？"},"分析":{"move":"拿一条反例检验大家默认的解释","reflect":"上一次你查过数据再改主意，真正改变结论的是哪一条记录？"},"回顾":{"move":"翻出这件事第一次讨论时留下的记录","reflect":"最近一次你把旧做法放回当时的处境，哪个原先让你困惑的决定因此变得说得通？"},"搜集":{"move":"把访谈中的关键原话存成可检索的资料","reflect":"上次有人找你问一个偏门问题，你之前留下的哪份资料实际派上了用场？"},"学习":{"move":"把刚学会的一个技巧换个场景用一次","reflect":"你最近学的一项技能，在哪次独立使用时第一次让你感到自己已经会了？"},"思维":{"move":"留出一段不受打扰的时间推敲一个疑问","reflect":"最近一次你独自想透一个问题，回来后提出的哪个问题把讨论往前推进了一步？"},"理念":{"move":"借用另一门手艺的思路画出一个新方案","reflect":"回想上次把两个看似无关的点子拼到一起，其中哪个连接最后留在了成品里？"},"前瞻":{"move":"把理想中的使用场景写成一段具体见闻","reflect":"上次你描绘了一幅未来的图景，听者随后做了哪件和那幅图景有关的事？"},"战略":{"move":"标出主方案需要改走备选路线的节点","reflect":"最近一次中途换路，是哪个早已留意的信号让你及时作了选择？"}};
+  const combinations = {"执行力|执行力":{"cue":"回想一次赶在约定时间前交出成品的经历。开工、处理卡点、最后收尾，哪两步最能看出你自己的做法？","try":"挑一件本周能交付的小事。完成后记下两个实际推动它向前的动作，试着分别对应这两项才干；只有一个能对上，也值得记下来。"},"执行力|影响力":{"cue":"一次分组作业定了方向，却迟迟没人动手。回想当时，哪句话让人愿意接手，哪个动作让第一份成果真的出现？","try":"下次遇到悬着的任务，向一位伙伴提出具体邀请，约好各自先交什么。到约定时间看一眼，两个人是否都交出了说好的那一部分。"},"执行力|关系建立":{"cue":"一起筹备聚餐时，一位原本答应帮忙的朋友临时抽不开身。你当时怎样照顾彼此的处境，又怎样把剩下的事安排下去？","try":"和搭档各说一件下周最容易耽搁的事，一起调换一项分工。事后问对方这次是否轻松一些，再看看原定要交的东西是否按时完成。"},"执行力|战略思维":{"cue":"手头有半天时间改一份说明书，意见却互相冲突。有没有一次，你先想清最值得改的是哪里，再动手改出了读者能用的版本？","try":"选一处最容易被误解的说明，写下你认为读者会卡住的原因，只改这一处。请一位没看过旧稿的人照着做，记录他实际停在哪一步。"},"影响力|影响力":{"cue":"讨论里人人都有意见，却没人作出决定。回想你参加过的类似场合，哪一次发言改变了讨论方向？哪一次让别人主动接过了话？","try":"在一次有分歧的讨论中提出一个清楚的主张，然后留出沉默。结束时记下别人如何回应，以及这句话是否影响了最后的选择。"},"影响力|关系建立":{"cue":"一位平时很少发言的伙伴提过好主意，却没在讨论会上开口。你有没有帮人把想法带进讨论，同时让对方保留自己表达的空间？","try":"会前征得一位伙伴同意，请他用自己舒服的方式介绍一个想法。会后请他确认原意有没有传达清楚，再听听他下次想怎样参与。"},"影响力|战略思维":{"cue":"你看到一种值得试的新做法，其他人还在犹豫。回想当时，你怎样判断它值得投入，又怎样把这个判断讲到别人能参与讨论？","try":"挑一项想推动的改变，用一个真实例子讲清它能解决什么问题。请听的人用自己的话复述收益和顾虑，看看哪一处仍需要证据。"},"关系建立|关系建立":{"cue":"几个人合作久了，有人越来越少参与。回想你第一次觉察变化的那个瞬间，当时看到什么？后来哪一次互动让关系发生了变化？","try":"约一位近期合作的伙伴聊十分钟，问他哪种配合最舒服。下次照他说的调整一处，再请他指出，具体哪一刻更容易参与了。"},"关系建立|战略思维":{"cue":"两个人对同一项安排的反应很不一样。有没有一次，你听懂了其中一个人的经历，才发现自己原先对问题的判断需要改变？","try":"为一次共同出行拟两个方案，先记下你预计大家会在意什么，再各听一位同行者的理由。回来圈出一条因此改变的判断。"},"战略思维|战略思维":{"cue":"面对一个没有标准答案的问题，可能会想查证来龙去脉，也可能想换个角度重提问题。回顾最近一次真正改变主意的时刻，是什么让你转向？","try":"挑一个尚未决定的问题，写下目前最有把握的解释与另一种可能。找一条能区分两者的事实，记下查证前后你的结论有没有变化。"}};
+  const domains = [
+    {name:'执行力', key:'execution', about:'把想法变成看得见的成果'},
+    {name:'影响力', key:'influence', about:'让想法被听见，带动他人参与'},
+    {name:'关系建立', key:'relationships', about:'了解彼此，让合作持续下去'},
+    {name:'战略思维', key:'thinking', about:'理解信息，发现值得尝试的方向'}
+  ];
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  const domainKey = name => domains.find(d => d.name === name)?.key || 'neutral';
+  const stamp = row => '<span class="sg-badge sg-'+domainKey(row.domain)+'">'+esc(row.domain)+'</span>';
+  const line = (title, body) => '<div class="sg-line"><strong>'+esc(title)+'</strong><p>'+esc(body)+'</p></div>';
+
+  function exampleFor(name,answers) {
+    if(!Array.isArray(answers)||answers.length!==180||!answers.every(n=>Number.isInteger(n)&&n>=0&&n<=4))return '';
+    const id=traceModel.names.indexOf(name);
+    let best=null;
+    traceModel.weights.forEach((choices,q)=>{
+      const choice=answers[q];if(choice===2)return;
+      const contribution=pos=>choices[pos].find(pair=>pair[0]===id)?.[1]??0;
+      const delta=contribution(choice)-contribution(2);
+      if(delta>0&&(!best||delta>best.delta))best={q,choice,delta};
+    });
+    if(!best)return '';
+    const note='第 '+(best.q+1)+' 题，你选了“'+traceModel.labels[best.choice]+'”。按本页工作簿的计分公式，这个选择比“居中”给“'+name+'”多计 '+best.delta+' 个原始分。';
+    return line('本次作答举例',note);
+  }
+  function deepReading(rows,answers) {
+    return rows.map((row,i) => {
+      const title = '<summary><span class="sg-rank">'+row.rank+'</span><span class="sg-name">'+esc(row.name)+'</span>'+stamp(row)+'<span class="sg-chevron" aria-hidden="true"></span></summary>';
+      return '<details class="sg-focus"'+(i===0?' open':'')+'>'+title+'<div class="sg-reading"><p class="sg-tag">'+esc(row.tag)+'</p>'
+        +line('你可能怎样运用它',row.behavior)+line('容易忽略什么',row.caution)
+        +line('本周试一次',row.exercise)+line('回想一次亲身经历',actions[row.name].reflect)+exampleFor(row.name,answers)+'</div></details>';
+    }).join('');
+  }
+  function focusRail(rows) {
+    return '<div class="sg-rail" aria-label="跳至主题解读">'+rows.map((r,i)=>'<button type="button" class="sg-'+domainKey(r.domain)+'" data-sg-index="'+i+'"><small>第 '+r.rank+' 位</small><b>'+esc(r.name)+'</b></button>').join('')+'</div>';
+  }
+  function pairText(first, second) {
+    if (!first || !second) return '<p class="sg-pair-prompt">选两项主题，看看它们在同一件事里可以怎样配合。</p>';
+    if (first.name===second.name) return '<p class="sg-pair-prompt">请选两个不同的主题。</p>';
+    const key=domains.filter(d=>d.name===first.domain || d.name===second.domain).map(d=>d.name);
+    if(key.length===1)key.push(key[0]);
+    const situation=combinations[key.join('|')];
+    if(!situation)return '';
+    const step=row=>'<li><strong>'+esc(row.name)+'</strong><span>'+esc(actions[row.name].move)+'</span></li>';
+    return '<ol class="sg-steps">'+step(first)+step(second)+'</ol>'+line('想一个具体情境',situation.cue)+line('怎样验证',situation.try);
+  }
+  function pairSection(rows) {
+    if(rows.length<2)return '';
+    const ambiguous=rows.filter(r=>r.rank<=rows[1].rank).length>2;
+    const choices=(label,current)=>'<label>'+label+'<select><option value="">选择主题</option>'+rows.map(r=>
+      '<option value="'+esc(r.name)+'" data-domain="'+esc(r.domain)+'"'+(r===current?' selected':'')+'>'+esc(r.name)+'</option>').join('')+'</select></label>';
+    const a=ambiguous?null:rows[0], b=ambiguous?null:rows[1];
+    return '<section class="sg-section sg-pair" data-sg-pair><h2>两项优势怎样配合</h2><p class="sg-intro">选一件正要做的事，把两项主题分别用在一个步骤上。</p><div class="sg-pickers">'+choices('第一项',a)+choices('第二项',b)+'</div><div class="sg-pair-result" aria-live="polite">'+pairText(a,b)+'</div></section>';
+  }
+  function domainSection(rows,flat) {
+    const groups=domains.map(d=>{
+      const matches=rows.filter(r=>r.domain===d.name);
+      return '<section class="sg-domain sg-'+d.key+'"><h3>'+esc(d.name)+'</h3><p>'+esc(d.about)+'</p><ol>'+matches.map(r=>
+        '<li class="'+(!flat&&r.rank<=10?'sg-emphasis':'')+'"><span aria-label="第 '+r.rank+' 名">'+r.rank+'</span>'+esc(r.name)+'</li>').join('')+'</ol></section>';
+    });
+    return '<section class="sg-section"><h2>四个领域</h2><p class="sg-intro">'+(flat?'数字是本次并列名次。':'数字是本次名次，加深显示排在前十的主题，并列主题一并计入。')+'</p><div class="sg-domains">'+groups.join('')+'</div></section>';
+  }
+  function renderOverview({rows,neutral=false,sameSide=false,answers=null}) {
+    if(!Array.isArray(rows)||rows.length!==34||new Set(rows.map(r=>r.name)).size!==34||
+       !rows.every(r=>Object.hasOwn(actions,r.name)&&Number.isInteger(r.rank)&&r.rank>=1&&r.rank<=34&&domains.some(d=>d.name===r.domain)))return '';
+    const ordered=rows.slice().sort((a,b)=>a.rank-b.rank), flat=neutral||ordered[0].rank===ordered.at(-1).rank;
+    const lead=ordered.filter(r=>r.rank<=5), next=ordered.filter(r=>r.rank>5 && r.rank<=10);
+    let html='';
+    if(flat){
+      html='<section class="sg-section"><h2>怎样读这份并列结果</h2><p class="sg-intro">'+(neutral?'180 道题都选了居中，所有主题并列。':'这次所有主题的倾向分相同。')+'可以从一次印象深刻的经历出发，在下方找出符合自己做法的主题。</p></section>';
+    }else{
+      const title=lead.length===5?'前五项优势':'排在前列的主题';
+      const tied=lead.length>5?'第五名附近出现同分，以下 '+lead.length+' 项一并呈现。':'从一个熟悉的主题开始，看看它在你最近的经历里怎样发挥作用。';
+      const intro=sameSide?'这份答卷始终偏向同一侧。阅读时，先找一件做过的事来核对描述。':tied;
+      html='<section class="sg-section"><h2>'+title+'</h2><p class="sg-intro">'+intro+'</p>'+focusRail(lead)+'<div class="sg-focuses">'+deepReading(lead,answers)+'</div></section>'+pairSection(lead);
+      if(next.length)html+='<section class="sg-section"><h2>也可以调动的主题</h2><p class="sg-intro">这些主题排在第六至第十名的范围。遇到对应的情境，可以试试右侧的做法。</p><ol class="sg-next">'+next.map(r=>'<li><span class="sg-rank">'+r.rank+'</span><strong>'+esc(r.name)+'</strong><span>'+esc(actions[r.name].move)+'</span></li>').join('')+'</ol></section>';
+    }
+    html+=domainSection(ordered,flat);
+    return '<div class="sg-guide">'+html+'</div>';
+  }
+  document.addEventListener('click',e=>{
+    const back=e.target.closest?.('[data-sg-back]');
+    if(back){
+      const focus=Array.from(back.closest('.report')?.querySelectorAll('.sg-focus')||[]).find(el=>el.querySelector('.sg-name').textContent===back.dataset.sgBack);
+      if(focus){focus.open=true;focus.querySelector('summary').focus({preventScroll:true});focus.scrollIntoView({block:'start'});}
+      return;
+    }
+    const button=e.target.closest?.('[data-sg-index]');if(!button)return;
+    const focus=button.closest('.sg-guide')?.querySelectorAll('.sg-focus')[Number(button.dataset.sgIndex)];
+    if(focus){focus.open=true;focus.querySelector('summary').focus({preventScroll:true});focus.scrollIntoView({block:'start'});}
+  });
+  document.addEventListener('change',e=>{
+    const wrapper=e.target.closest?.('[data-sg-pair]');if(!wrapper||e.target.tagName!=='SELECT')return;
+    const choices=Array.from(wrapper.querySelectorAll('select'),s=>{const opt=s.selectedOptions[0];return opt?.value&&Object.hasOwn(actions,opt.value)?{name:opt.value,domain:opt.dataset.domain}:null;});
+    wrapper.querySelector('.sg-pair-result').innerHTML=pairText(...choices);
+  });
+  window.StrengthReport={renderOverview};
+})();</script><script>"use strict";
 const main=document.querySelector("#main");
 const dlg=document.querySelector("#dialog");
 const dcontent=document.querySelector("#dcontent");
@@ -402,7 +568,7 @@ function about(){
  <div class="sources"><a href="${source}" target="_blank" rel="noopener noreferrer">2012 年发布记录</a><a href="${ORIGINAL}" target="_blank" rel="noopener noreferrer">工作簿历史存档</a></div></section>
  <section><h2>分数怎样算</h2><p>特别同意某一侧记 3，比较同意记 2，居中记 1。每项才干从原表指定的作答格取数，按公式加减后，除以该主题的固定分母。分母在 15 至 20 之间。一道题可以影响多个主题。</p>
  <p>原表有 7 个计分格引用了其他行，网页按实际引用计算。原表的排名公式遇到多个主题同分时可能漏项，网页版将相同分数列为并列名次，并完整展示 34 项。页面显示三位小数，排名使用未舍入的分数。</p>
- <p>5 组测试答卷的 170 个主题得分已经与 Excel 复算核对。行为解读和本周练习为本页独立撰写。</p></section>
+ <p>5 组测试答卷的 170 个主题得分已经与 Excel 复算核对。行为解读和本周练习为本页独立撰写。</p><div class="sources"><a href="https://mycontent.gallup.com/public/cliftonstrengths/pdfs/reportsamples/34/CliftonStrengths_34_Report_Don_Clifton_zh-CN.pdf" target="_blank" rel="noopener noreferrer">盖洛普官方 34 项报告样本</a></div></section>
  <section><h2>首次打开与续答</h2><p>首次作答会读取题目。在线题源固定到一个公开移植版本，已按历史原表校对，并逐次检查完整性。工作簿与移植版的计分存在差异，网页采用工作簿公式。</p>
  <p>题目和进度保存在当前浏览器，答案不上传。共用设备可在首页选择“换人作答”。切换设备、浏览器或网址，进度可能无法沿用。</p>
  <div class="sources"><a href="https://github.com/zhuyilong32/GallUp-Simple/tree/${MODEL.commit}" target="_blank" rel="noopener noreferrer">公开移植记录</a>${linkButton("local","从本机读取原表")}</div></section></section>`;
@@ -454,19 +620,19 @@ function sampleAnswers(){
 function reportScreen(){
  const ans=example?sampleAnswers():record.answers,r=compute(ans);
  const neutral=ans.every(x=>x===2),sameSide=ans.every(x=>x<2)||ans.every(x=>x>2);
- const leaders=r.order.filter(t=>r.ranks[t]<=5);
- const info=example?"这份报告来自一组模拟选择，用于预览。":"以下排序反映你在这份答卷中的相对偏好。";
+ const guideRows=r.order.map(t=>({name:MODEL.names[t],rank:r.ranks[t],score:r.score[t],...PROFILES[MODEL.names[t]]}));
+ const guide=StrengthReport.renderOverview({rows:guideRows,neutral,sameSide,answers:ans});
+ const info=example?"这是一份模拟答卷的 34 项优势报告。":"以下 34 项按你在本次答卷中的相对倾向排列。";
  const counts=new Map();for(const rank of r.ranks)counts.set(rank,(counts.get(rank)||0)+1);
  const rows=r.order.map(t=>{
   const name=MODEL.names[t],p=PROFILES[name],rank=r.ranks[t];
   return `<details data-theme="${t}" id="theme-${t}"><summary><span class="rank">${rank}${counts.get(rank)>1?'<small> 并列</small>':''}</span><strong class="theme">${name}</strong><span class="domain">${p.domain}</span><span class="val">${r.score[t].toFixed(3)}</span></summary>
-  <div class="detail"><p><b>行为表现</b>　${p.behavior}</p><p><b>使用提醒</b>　${p.caution}</p><p><b>本周练习</b>　${p.exercise}</p>
+  <div class="detail">${rank<=5 && !neutral && r.ranks.some(v=>v!==1)?`<button class="link noprint" data-sg-back="${escapeHtml(name)}">阅读${escapeHtml(name)}的详细解读</button>`:`<p><b>行为表现</b>　${p.behavior}</p><p><b>使用提醒</b>　${p.caution}</p><p><b>本周练习</b>　${p.exercise}</p>`}
   <details class="evidence" data-explain="${t}"><summary>查看得分依据</summary><div class="calc"></div></details></div></details>`;
  }).join("");
  return `<section class="wrap report"><header><h1>${example?"示例报告":"测评结果"}</h1><p>${info}</p><div class="report-actions">${example?bigButton("start","进入测评"):linkButton("review","回看作答")}${linkButton("print","打印 / PDF")}</div></header>
- ${neutral?'<p class="notice">所有题目均选了居中。这份答卷没有表达明确的左右偏好，请结合实际经历阅读得分。</p>':sameSide?'<p class="notice">所有答案均偏向同一侧，可回看是否符合你平时的做法。</p>':""}
- ${!neutral&&leaders.length<=8?`<h2>${leaders.length===5?"前五项":"靠前的主题"}</h2><div class="leaders">${leaders.map(t=>`<button data-leader="${t}"><small>第 ${r.ranks[t]} 位</small><strong>${MODEL.names[t]}</strong><span>${PROFILES[MODEL.names[t]].tag}</span></button>`).join("")}</div>`:""}
- <h2>完整排名</h2><div class="ranklist">${rows}</div><p class="report-foot">按历史工作簿计分，官方一致性未经验证。</p><div class="report-actions noprint">${!example?linkButton("reset","换人作答"):""}${linkButton("about","计分说明")}</div></section>`;
+ ${guide}
+ <h2>完整排名</h2><p class="report-foot">这 34 项按本次得分排列。靠后的主题也可以运用，展开任意一项可查看解读和得分依据。</p><div class="ranklist">${rows}</div><p class="report-foot">本页按 2012 年流传的工作簿计分，解读与练习为独立编写，与盖洛普官方结果的吻合程度尚未验证。</p><div class="report-actions noprint">${!example?linkButton("reset","换人作答"):""}${linkButton("about","计分说明")}</div></section>`;
 }
 function detailFor(target){
  const t=Number(target.dataset.explain),ans=example?sampleAnswers():record.answers,score=compute(ans);
@@ -519,12 +685,12 @@ document.addEventListener("keydown",e=>{
 });
 function preparePrint(){
  if(page!=="report"||printOpen)return;
- printOpen=Array.from(main.querySelectorAll(".ranklist details"),el=>[el,el.open]);
- printOpen.forEach(([el])=>el.open=el.hasAttribute("data-theme"));
+ printOpen=Array.from(main.querySelectorAll(".ranklist details,.sg-focus"),el=>[el,el.open]);
+ printOpen.forEach(([el])=>el.open=el.hasAttribute("data-theme")||el.classList.contains("sg-focus"));
 }
 window.addEventListener("beforeprint",preparePrint);
 window.addEventListener("afterprint",()=>{if(printOpen){printOpen.forEach(([el,old])=>el.open=old);printOpen=null;}});
-loadRecord();go("home");</script>
+loadRecord();example=location.hash==="#sample";go(example?"report":"home");</script>
 </body><!-- Included open-source library licenses
                                  Apache License
                            Version 2.0, January 2004
