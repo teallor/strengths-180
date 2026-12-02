@@ -176,9 +176,9 @@ footer :is(a,button) { min-height: 44px; display: inline-flex; align-items: cent
   .quiz,.report,.method,.about,.topics,.info { padding-block: 20px max(35px,env(safe-area-inset-bottom,0px)) }
   .track { margin: 4px 0 20px }
   .quiz :is(h1,.scenario) { font-size: clamp(1.36rem,5.55vw,1.7rem); line-height: 1.46 }
-  .pair { grid-template-columns: minmax(0,1fr); margin-top: 16px; gap: 8px }
-  .pair .option,.pair>article { display: grid; grid-template-columns: 16px minmax(0,1fr); align-items: baseline; gap: 9px; padding: 13px 14px; border-radius: 13px }
-  .option .letter,.pair>article>.letter { margin: 0; font-size: .84rem }
+  .pair { margin-top: 16px; gap: 8px }
+  .pair .option,.pair>article { padding: 13px 14px 15px; border-radius: 13px }
+  .option .letter,.pair>article>.letter { margin-bottom: 6px; font-size: .84rem }
   .option p,.pair>article>p { font-size: 1.04rem; line-height: 1.58 }
   fieldset { margin-top: 17px } fieldset legend,.scale-label { font-size: .91rem }
   .scale { padding: 3px; gap: 1px; border-radius: 12px }
@@ -199,7 +199,7 @@ footer :is(a,button) { min-height: 44px; display: inline-flex; align-items: cent
   .home .actions { padding-inline: 8px; column-gap: 14px }
   .nav,.nav>.wrap { gap: 0 11px } .nav :is(a,button) { font-size: .85rem }
   .scale button { font-size: .82rem; padding-inline: 1px }
-  .pair .option,.pair>article { padding: 11px; column-gap: 7px }
+  .pair .option,.pair>article { padding: 11px }
   .option p,.pair>article>p { font-size: 1rem }
   .ranklist .rank { min-width: 1.85em }
 }
@@ -216,7 +216,7 @@ footer :is(a,button) { min-height: 44px; display: inline-flex; align-items: cent
   .home .sculpture { grid-column: 2; grid-row: 1 / span 4; width: 100%; height: clamp(150px,50svh,245px); aspect-ratio: auto; margin: 0; background-image: var(--phone-image,var(--hero-image,none)); background-position: center; background-size: contain }
   .home .resume-note,.home .home-note { grid-column: 1; grid-row: 4; width:auto; margin:4px 0 }
   .quiz { padding-block: 12px max(20px,env(safe-area-inset-bottom,0px)) }
-  .track { margin-bottom: 10px } .pair { grid-template-columns: repeat(2,minmax(0,1fr)); margin-top: 12px }
+  .track { margin-bottom: 10px } .pair { margin-top: 12px }
 }
 @media(prefers-reduced-motion:reduce){ *,*::before,*::after { scroll-behavior: auto !important; transition: none !important; animation: none !important } }
 @media print{
